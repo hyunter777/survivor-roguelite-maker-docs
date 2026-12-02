@@ -12,7 +12,7 @@ All content in the package is copyright FlyCat unless `Assets/SurvivorsMaker/Thi
 |---|---|---|
 | Demo sound effects and music (`Samples/Demo/Audio`) | Created by FlyCat for this package; no third-party recordings | — |
 | Inter font | SIL Open Font License 1.1 | `Samples/Demo/Licenses/inter-ofl.txt` |
-| Demo pixel fonts (`Samples/Demo/Art/Fonts`) | Kenney Fonts, CC0 1.0 | `Samples/Demo/Licenses/kenney-fonts.txt` |
+| Demo pixel font Galmuri (`Samples/Demo/Art/Fonts/Galmuri11-Bold.ttf`) | SIL OFL 1.1 | `Samples/Demo/Licenses/galmuri-ofl.txt` |
 | Characters, enemies, tiles, props and icons (`Samples/Demo/Art`) | FlyCat's own art; no third-party art | Per-file sources in `Samples/Demo/Art/sources.json` |
 | Visual effect sprite sheets | Rendered with Pixel VFX Studio; the MIT notice of the effect code it ports (pixelfx by Patch, pixel art VFX recipes by Hugo Duprez) is reproduced for the rendered output | `Third-Party Notices.txt` |
 | Unity UI, Input System, Test Framework | Not bundled; resolved by Package Manager under their own licenses | Their package licenses |

@@ -8,7 +8,8 @@ Released 2026-12-02. Free update for 1.0.0 owners. Paths and GUIDs of existing f
 - **Tools > Survivor Roguelite Maker > Content Browser** now opens Survivor Studio.
 - A new shared editor theme for every maker window.
 - Demo: new animated pixel characters, enemies, boss, effects and floor tiles; new item, weapon and UI icons; a pixel frame UI with a pixel display font.
-- Demo: new sound effects and new music, created by FlyCat for this package. Third-party notices moved to `Third-Party Notices.txt`; after upgrading from 1.0.0, delete the old `Third-Party Notices.md` and `Samples/Demo/Licenses/stable-audio-generated.txt`. See [Support and license](support-license.md).
+- Demo: new sound effects and new music, created by FlyCat for this package. Third-party notices moved to `Third-Party Notices.txt`; after upgrading from 1.0.0, delete the old `Third-Party Notices.md`, `Samples/Demo/Licenses/stable-audio-generated.txt`, `Samples/Demo/Licenses/kenney-fonts.txt` and the two `Samples/Demo/Art/Fonts/demo_pixel*.ttf` fonts.
+- Demo: the pixel display font is now Galmuri (SIL OFL). See [Support and license](support-license.md).
 - The demo ships inside the package at `Assets/SurvivorsMaker/Samples/Demo/`. Open `Scenes/ArenaDemo.unity` and press Play; it is not imported from the Package Manager Samples tab. See the [five-minute demo](getting-started/demo.md).
 - `SurvivorsGame.Begin(request, startWave)` starts a run at a later wave. A run started past the first wave is marked as using cheats and does not count for unlocks.
 - UI theme: display font and scale, card art, secondary and danger button art, pixel art scale and a disabled art tint. See [UI and localization](presentation/ui-localization.md).
