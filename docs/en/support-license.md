@@ -10,7 +10,7 @@ All content in the package is copyright FlyCat unless `Assets/SurvivorsMaker/Thi
 
 | Content | Source and license | License text |
 |---|---|---|
-| Demo sound effects (`Samples/Demo/Audio/Sfx`) | "Pixel Combat SFX" by Helton Yan (with Beto Bezerra), CC BY 4.0. Trimmed, level-matched and saved as 16-bit WAV | `Licenses/CC-BY-4.0.txt`; per-file sources in `Samples/Demo/Audio/Sfx/sources.json` |
+| Demo sound effects (`Samples/Demo/Audio/Sfx`) | "Pixel Combat SFX" by Helton Yan (with Beto Bezerra), CC BY 4.0. Trimmed, level-matched and converted to OGG | `Licenses/CC-BY-4.0.txt`; per-file sources in `Samples/Demo/Audio/Sfx/sources.json` |
 | Demo music (`Samples/Demo/Audio/Music`) | Generated music by the publisher | `Samples/Demo/Licenses/stable-audio-generated.txt` |
 | Inter font | SIL Open Font License 1.1 | `Samples/Demo/Licenses/inter-ofl.txt` |
 | Demo pixel fonts (`Samples/Demo/Art/Fonts`) | Kenney Fonts, CC0 1.0 | `Samples/Demo/Licenses/kenney-fonts.txt` |
