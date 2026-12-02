@@ -1,6 +1,6 @@
 # Feedback and audio
 
-`SpriteCharacterVisual` provides the built-in facing, walk motion, hit flash, attack punch and death animation. `PresentationSettings` holds view/feedback tuning. `WaveFeedback` consumes simulation events for pooled damage numbers, death effects, screen shake and sound. Critical damage can use distinct size/color.
+`SpriteCharacterVisual` provides the built-in facing, walk motion, hit flash, attack punch and death animation. `PresentationSettings` holds view/feedback tuning. `WaveFeedback` consumes simulation events for pooled damage numbers, death effects, screen shake and sound. Critical damage can use distinct size/color. In `PresentationSettings.DamageNumbers`, **Spread** is a start offset range in world units, so numbers that hit one spot spread out instead of stacking. **Pop Scale** makes a number larger when it appears (0 turns the pop off), and **Pop Seconds** sets how long it takes to settle.
 
 `SoundCatalogAsset` maps cues and events to audio clips, volume, pitch jitter, cooldown/concurrency and bus options. Music tracks use menu/combat/result contexts. Sound randomness is presentation-only and must not consume world.Random. Assign your own appropriately licensed clips; empty cues remain silent.
 
@@ -15,6 +15,7 @@ For custom events, consume `SimEventKind.Custom` and CustomId through `ICustomEv
 | Field / API | Purpose |
 |---|---|
 | `PresentationSettings` | Feedback/view configuration |
+| `DamageNumbers.Spread / PopScale / PopSeconds` | Damage number spread and spawn pop |
 | `SoundCue.Clips / Volume` | Cue source and level |
 | `Cooldown / MaxConcurrent` | Playback rate/concurrency |
 | `MusicTrack.Context` | Menu/combat/result selection |

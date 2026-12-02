@@ -60,3 +60,19 @@ The inventory contains 46 captured images and 10 concept diagrams. Captions iden
 | weapon-inspector | captured | authoring/weapons.md |
 | weapon-lab | captured | tools/weapon-lab.md |
 | weapon-tier-chain | captured | authoring/weapon-tiers.md, recipes/weapon-evolution.md |
+
+## Needed for 1.1.0
+
+These captures do not exist yet. The pages below describe the screens in text only; add the image reference when the file is in `docs/assets`.
+
+| Asset id | Status | Used on | What to capture |
+|---|---|---|---|
+| survivor-studio-overview | needed | tools/survivor-studio.md, tools/index.md | Survivor Studio on the demo content's Overview page: sidebar groups with count badges, health card, page tiles and the NEXT row |
+| survivor-studio-form-problems | needed | tools/survivor-studio.md, tools/wizards-validation.md | Studio with a weapon selected: list, form with its problems and buttons, the problem panel open at the bottom and the Play Test menu |
+| demo-menu | recapture | getting-started/demo.md, recipes/field-mode.md | Demo main menu with the new pixel frame UI and display font |
+| demo-gameplay | needed | getting-started/demo.md, getting-started/samples.md | Demo run with the new animated characters, enemies, effects, floor tiles and the HUD above the arena |
+| demo-shop | needed | getting-started/demo.md | Demo shop or level-up choice screen with the new card and button art |
+| game-overview | recapture | index.md | Home page capture with the new demo art |
+| content-browser | recapture | tools/content-browser.md | The page now notes that the menu opens Survivor Studio; replace with a Studio capture or keep as the 1.0.0 window |
+| feature-map, validation-issues | recapture | introduction/features.md, help/troubleshooting.md | These show the 1.0.0 Content Browser; recapture in Survivor Studio |
+| run-summary, save-continue, options-menu | recapture | playtesting/metrics.md, saves/continue.md, saves/options-migrations.md | In-game screens with the 1.0.0 demo UI; recapture with the new pixel frame UI |

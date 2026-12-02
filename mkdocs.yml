@@ -79,6 +79,7 @@ nav:
   - Progression: authoring/progression.md
   - Settings: authoring/settings.md
 - Maker tools:
+  - Survivor Studio: tools/survivor-studio.md
   - Tools overview: tools/index.md
   - Content Browser: tools/content-browser.md
   - Wave Editor: tools/wave-editor.md

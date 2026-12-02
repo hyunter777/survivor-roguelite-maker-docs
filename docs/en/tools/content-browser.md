@@ -1,5 +1,8 @@
 # Content Browser
 
+!!! note "1.1.0"
+    [Survivor Studio](survivor-studio.md) now covers browsing, creating, editing and validating content. **Tools > Survivor Roguelite Maker > Content Browser** opens the Studio. Its sidebar pages, searchable list, form and problem panel replace the Content Browser tree and validation list described below.
+
 Content Browser gathers the connected content graph and validation issues. Use it after adding assets or changing ids, tiers and references. Use its results together with the conditional inspectors, then play the scene.
 
 Wave Editor exposes wave/groups/entries and expected spawning over time. Compare expected schedule counts with admitted spawns in a real run. Compare the schedule with a recorded Horde Preview and measured Run Pacing results. Asset edits use Unity Undo; keep a content version in source control for repeatable analysis.

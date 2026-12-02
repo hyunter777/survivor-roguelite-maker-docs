@@ -1,8 +1,11 @@
 # Index
 
+Start with [Survivor Studio](survivor-studio.md) (**Window > Survivor Roguelite Maker > Survivor Studio**). It lists, creates and edits the content of a game, checks it while you edit and starts play tests. Its **Tools** menu and form buttons open the tools below as tabs beside it, with the selected content and asset already chosen. Each tool also stays available under **Tools > Survivor Roguelite Maker**.
+
 | Menu suffix | Question |
 |---|---|
-| Content Browser | Are my content references and rules valid? |
+| Survivor Studio (Window menu) | What does my content hold, and is it ready to play? |
+| Content Browser | Opens Survivor Studio in 1.1.0 |
 | Wave Editor | What is scheduled to spawn, and when? |
 | Balance Simulator | How do bots perform across whole runs? |
 | Run Pacing | Where does wave threat outgrow player power or income? |
@@ -42,6 +45,7 @@ Supply Content, Settings, SimSettings, Arena and a BuildSpec whose ids exist in 
 
 | Field / API | Purpose |
 |---|---|
+| `Survivor Studio` | Window/Survivor Roguelite Maker/Survivor Studio |
 | `Content` | Selected registry |
 | `Settings override` | Empty uses Content.Settings |
 | `Job` | Step, Progress, Cancel, Result |
@@ -56,4 +60,4 @@ Unity Search listing the Survivor Roguelite Maker tool commands.
 
 Validate connected content before starting a new measurement or run. Keep the settings, seed and content version with any result you compare. For code-only adapters, compile against the package version you ship and configure the required authored data before gameplay.
 
-[Documentation home](../index.md) · [Content Browser](content-browser.md) · [Wave Editor](wave-editor.md) · [Balance Simulator](balance-simulator.md)
+[Documentation home](../index.md) · [Survivor Studio](survivor-studio.md) · [Wave Editor](wave-editor.md) · [Balance Simulator](balance-simulator.md)

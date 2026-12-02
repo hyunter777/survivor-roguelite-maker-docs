@@ -16,7 +16,7 @@ Assign audio clips to the generated sound cues and replace the placeholder visua
 3. Add the weapon to your `ContentAsset.Weapons` list. To offer it at the start, also add it to your character's Starting Weapons. For normal shop/level-up use, configure availability and offer-channel eligibility.
 4. Add a view entry with the weapon's Id to your view catalog. Assign a sprite or prefab, and optionally a separate projectile visual. Missing visual entries use fallback rendering.
 5. Open **Tools/Survivor Roguelite Maker/Weapon Lab**, assign your content/settings and weapon, and measure it against dummies. Then open **Build Lab** to test it with a character and items.
-6. Validate the content in **Content Browser**, then start a fresh run to use the updated definition graph.
+6. Validate the content in **Survivor Studio** (**Window > Survivor Roguelite Maker > Survivor Studio**), then start a fresh run to use the updated definition graph. The Studio's **Play Test > With this weapon** starts a run with the selected weapon.
 
 ## Entry point and reference fields
 

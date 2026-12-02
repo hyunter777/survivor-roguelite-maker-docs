@@ -1,9 +1,10 @@
 # Five-minute demo
 
-1. Choose **Tools > Survivor Roguelite Maker > Prepare Demo Text Resources** and wait for the import to finish.
-2. Choose **Tools > Survivor Roguelite Maker > Build Demo**.
-3. Open `Assets/SurvivorsMaker/Samples/Demo/Scenes/ArenaDemo.unity`.
-4. Press **Play**.
+1. If TMP Essential Resources are not in the project yet, choose **Tools > Survivor Roguelite Maker > Prepare Demo Text Resources** and wait for the import to finish. The standard **Window > TextMeshPro > Import TMP Essential Resources** command also works.
+2. Open `Assets/SurvivorsMaker/Samples/Demo/Scenes/ArenaDemo.unity`.
+3. Press **Play**.
+
+The demo content is already built, so you do not need to run **Build Demo** before playing.
 
 ## Play the first loop
 
@@ -18,7 +19,9 @@ The HUD displays health, experience, level, wave and currency. Open the pause me
 
 ## Edit the demo
 
-Edit the included content under `Assets/SurvivorsMaker/Samples/Demo/`. The builder regenerates its output when you run **Build Demo**. Keep lasting changes in your own game folder.
+Open **Window > Survivor Roguelite Maker > Survivor Studio** and pick `Samples/Demo/Content/Generated/Content.asset` in the top bar. Edit an asset in its form, then use **Play Test** to try it: from the start, with the selected weapon or enemy, or from the selected wave. See [Survivor Studio](../tools/survivor-studio.md).
+
+Edits to `Content/Generated` stay until you run **Build Demo**. **Tools > Survivor Roguelite Maker > Build Demo** rebuilds the generated content, UI and scene from `Content/Data/DemoContentDefinition.cs` and replaces generated changes. Run it only after you edit that authoring source. Keep lasting changes in your own game folder.
 
 To create an independent game, choose **Tools > Survivor Roguelite Maker > New Game Project...**.
 

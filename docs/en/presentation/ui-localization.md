@@ -4,6 +4,8 @@ GameUiRoot connects menu, HUD, choices, shop, pause/options and results. Generat
 
 Content DisplayName/Description are readable defaults. TextKey and LocalizedTextAsset/ITextProvider supply translations without changing save ids. Assign bootstrap.Text and test missing-key fallback as well as a translated language. User language and accessibility are options, separate from authored theme data.
 
+`GameUiRoot.Theme` also takes optional art. **Display Font** draws titles, headings and buttons; body and small text keep **Font**. **Display Font Scale** resizes display-font text, because pixel fonts often draw smaller. **Card Sprite** frames item, weapon and choice cards and falls back to the panel sprite. **Secondary Button Sprite** and **Danger Button Sprite** (each with a hover sprite) give secondary and destructive buttons their own art and fall back to the button sprites. **Art Pixel Scale** sets reference pixels per sprite pixel for assigned frame art; whole numbers keep pixel art crisp, and 0 uses the sprite's own pixels per unit. **Disabled Art Tint** tints button art while the button is disabled. Empty art fields use generated rounded shapes.
+
 Route focused text input to the UI and suppress movement in your input adapter while typing. Test navigation and readable contrast in both editor and player.
 
 ## Entry point and reference fields
@@ -14,6 +16,8 @@ Route focused text input to the UI and suppress movement in your input adapter w
 |---|---|
 | `GameUiRoot` | Screen/session binding |
 | `UiTheme` | Layout/color/font settings |
+| `DisplayFont / DisplayFontScale` | Title, heading and button font |
+| `CardSprite / ArtPixelScale` | Card art and pixel art scale |
 | `TextKey` | Stable translation lookup |
 | `LocalizedTextAsset` | Bootstrap text provider |
 | `OptionsState.Language` | User language selection |

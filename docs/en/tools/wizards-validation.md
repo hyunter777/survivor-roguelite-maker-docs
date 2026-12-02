@@ -6,7 +6,7 @@ Use **Tools/Survivor Roguelite Maker/Build UI Prefabs** when you need editable g
 
 Use Display Name and Description for readable defaults, and Text Key with a `LocalizedTextAsset`/`ITextProvider` for localized strings. Keep ids unchanged when translating. Assign the text asset on the bootstrap; UI content names and descriptions then use that provider with fallback text.
 
-Open **Tools/Survivor Roguelite Maker/Content Browser** and validate your selected content. Also review inspector warnings for invalid numbers, missing references, duplicate ids, rule configuration errors and tier cycles. Run whole-content validation before play. Validate the whole registry after editing interconnected assets or importing CSV.
+Open **Window/Survivor Roguelite Maker/Survivor Studio** and select your content. The Studio validates it while you edit; its status badge and problem panel show the results (see [Survivor Studio](survivor-studio.md)). Also review inspector warnings for invalid numbers, missing references, duplicate ids, rule configuration errors and tier cycles. Run whole-content validation before play. Validate the whole registry after editing interconnected assets or importing CSV.
 
 ## Entry point and reference fields
 
