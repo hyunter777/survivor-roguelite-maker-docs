@@ -56,7 +56,7 @@ Type in the search field to filter the list by title, detail or asset name. Each
 
 - **New** opens the template menu for the page. The Bosses page offers the blank and boss templates, and a new asset made there is marked as a boss. New assets are saved next to the last asset on the page, or next to the content.
 - **Duplicate** copies the selected asset.
-- **Remove** removes the asset from the content. The asset file stays in the project, and Undo puts the reference back. Elites cannot be removed here.
+- **Remove** removes the asset from the content. The asset file stays in the project, and Undo puts the reference back. On the Elites page the Remove button is turned off.
 
 The form starts with the asset's own problems, then shortcut buttons, then the asset's inspector:
 
@@ -84,7 +84,7 @@ The status badge in the top bar shows the error count, the warning count, or **N
 | Choice | Available when | Run |
 |---|---|---|
 | From the start | Always | The game's main menu |
-| With this weapon | A weapon is selected | A run with the weapon as the starting weapon. If the character cannot start with it, the run starts normally and the weapon is given |
+| With this weapon | A weapon is selected | A run with the weapon as the starting weapon. If the character's starting weapons leave it out, the run starts normally and the weapon is given |
 | With this enemy | An enemy is selected | A normal run, then the enemy is spawned several times (five by default) |
 | From this wave | A wave that an arena plays is selected | A run in that arena that starts at that wave |
 
